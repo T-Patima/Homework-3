@@ -1,0 +1,91 @@
+header {
+    background-color: #ff6347;
+    color: white;
+    padding: 15px 0;
+    text-align: center;
+    font-size: 1.5em;
+    margin-bottom: 20px;
+}
+
+
+.profile-section {
+    display: flex;
+    align-items: flex-start;
+    margin: 20px;
+    padding: 10px;
+
+}
+
+.profile-image-container {
+    flex-shrink: 0;
+    margin-right: 20px;
+}
+
+
+.profile-img-circle {
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    display: block;
+}
+
+.profile-details {}
+
+.profile-details p {
+    margin: 5px 0;
+    line-height: 1.5;
+}
+
+h2 {
+    margin-left: 20px;
+    margin-top: 40px;
+}
+
+table {
+    width: calc(100% - 40px);
+    margin: 20px;
+    border-collapse: collapse;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+table th,
+table td {
+    border: 1px solid #ddd;
+    padding: 10px 15px;
+    text-align: left;
+}
+
+table th {
+    background-color: #ff6347;
+    color: white;
+    font-weight: bold;
+}
+
+table tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+h3 {
+    margin-left: 20px;
+    margin-top: 40px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+    background-color: #f2f2f2;
+    color: #555;
+    border-top: 1px solid #e7e7e7;
+}
+
+footer a {
+    color: #ff6347;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
